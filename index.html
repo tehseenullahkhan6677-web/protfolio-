@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mubashir — Junior Web Developer Portfolio | Pakistan</title>
+    <meta
+      name="description"
+      content="Portfolio of Mubashir, a Junior Web Developer in Pakistan building modern, responsive websites with foundational HTML, CSS, Java, and Next.js skills."
+    />
+    <meta
+      name="keywords"
+      content="Mubashir Web Developer, Junior Web Developer Pakistan, Web Developer Portfolio, Junior Frontend Developer Pakistan"
+    />
+    <meta name="author" content="Mubashir" />
+    <meta name="theme-color" content="#060B16" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MUBASHIR." />
+    <meta property="og:title" content="Mubashir — Junior Web Developer Portfolio | Pakistan" />
+    <meta
+      property="og:description"
+      content="Explore Mubashir's web development projects, foundational skills, working approach, and contact options for junior opportunities."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mubashir — Junior Web Developer Portfolio | Pakistan" />
+    <meta
+      name="twitter:description"
+      content="Junior Web Developer in Pakistan focused on modern, responsive, and user-friendly websites."
+    />
+
+    <!-- Inline SVG Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23060B16'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='32' fill='%23F1F5F9'%3EM%3Ctspan fill='%233B82F6'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Fonts: Outfit (Display), Plus Jakarta Sans (Body), JetBrains Mono (Indices/Data) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash: dark default unless user explicitly chose light -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('mubashir-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.querySelector('meta[name="theme-color"]').setAttribute('content', '#F8FAFC');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- Structured Data (Only accurate, verified details) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "name": "Mubashir",
+            "jobTitle": "Junior Web Developer",
+            "email": "mailto:adil9912aa@gmail.com",
+            "telephone": "+923375452754",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "PK"
+            },
+            "knowsAbout": ["HTML", "CSS", "Java", "Next.js"]
+          },
+          {
+            "@type": "WebSite",
+            "name": "MUBASHIR. — Junior Web Developer Portfolio",
+            "description": "Personal portfolio of Mubashir, a Junior Web Developer based in Pakistan."
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#0B1221] dark:bg-[#060B16] dark:text-[#F1F5F9] antialiased selection:bg-[#2563EB]/20 selection:text-[#0B1221] dark:selection:bg-[#3B82F6]/30 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
